@@ -1,0 +1,79 @@
+record_id,doi,decision,assessment_stage,primary_reason
+RA00004,10.1089/lap.2020.0839,included,refined eligibility,
+RA00005,10.1016/j.ejso.2020.04.001,included,refined eligibility,
+RA00008,10.12669/pjms.42.4.13369,excluded,refined eligibility,Robotic technique only
+RA00012,10.1007/s11701-025-02371-9,excluded,initial,Adrenal data not separable
+RA00139,10.1007/s00423-016-1494-0,included,refined eligibility,
+RA00150,10.1007/s00464-015-4611-1,included,refined eligibility,
+RA00153,10.1002/jso.24296,excluded,refined eligibility,Fluorescence assessment only
+RA00304,10.1007/s00268-013-2326-9,included,refined eligibility,
+RA00318,10.1245/s10434-013-3134-z,included,refined eligibility,
+RA00360,10.1016/j.acuro.2012.02.004,excluded,refined eligibility,No eligible complexity analysis
+RA00365,10.1007/s00464-012-2580-1,included,refined eligibility,
+RA00388,10.1245/s10434-012-2296-4,included,refined eligibility,
+RA00491,10.1016/j.surg.2008.08.032,included,refined eligibility,
+RA00501,10.1016/j.amjsurg.2007.04.016,included,refined eligibility,
+RA00548,10.1016/s0003-3944(03)00220-7,included,refined eligibility,
+RA00571,10.1007/s11701-025-03133-3,excluded,refined eligibility,No eligible complexity analysis
+RA00587,10.1007/s00423-026-04083-6,excluded,initial,Adult data not separable
+RA00591,10.1007/s11701-026-03763-1,excluded,refined eligibility,Robotic technique only
+RA00599,10.1111/iju.70740,included,refined eligibility,
+RA00609,10.1016/j.ejso.2026.112068,included,refined eligibility,
+RA00615,10.1016/j.ejso.2026.111988,included,refined eligibility,
+RA00631,10.1002/jso.70293,included,refined eligibility,
+RA00636,10.29271/jcpsp.2026.07.864,excluded,refined eligibility,Adult data not separable
+RA00637,10.3390/medicina62071350,excluded,refined eligibility,No eligible complexity analysis
+RA00666,10.3390/jcm15082876,included,refined eligibility,
+RA00694,10.1007/s00464-025-12416-7,included,refined eligibility,
+RA00697,10.1177/10926429251408415,included,refined eligibility,
+RA00699,10.1002/wjs.70221,included,refined eligibility,
+RA00723,10.1111/ases.70397,included,refined eligibility,
+RA00727,10.1016/j.surg.2026.110601,included,refined eligibility,
+RA00740,10.1111/iju.70221,included,refined eligibility,
+RA00746,10.1093/bjsopen/zraf133,included,refined eligibility,
+RA00787,10.1177/10926429251411372,excluded,initial,Adult data not separable
+RA00807,10.1002/rcs.70080,excluded,refined eligibility,No eligible complexity analysis
+RA00839,10.1245/s10434-024-16591-0,included,refined eligibility,
+RA00853,10.3390/jcm14041103,included,refined eligibility,
+RA00861,10.1016/j.euf.2024.09.001,included,refined eligibility,
+RA00944,10.4274/haseki.galenos.2024.9816,excluded,initial,No eligible complexity analysis
+RA00952,10.1038/s41598-024-63105-9,included,refined eligibility,
+RA00964,10.3760/cma.j.cn112330-20240129-00045,included,refined eligibility,
+RA00969,10.1089/lap.2023.0479,included,refined eligibility,
+RA00974,10.1016/j.ejso.2024.107986,included,refined eligibility,
+RA00982,10.1002/jso.27493,included,refined eligibility,
+RA00987,10.1089/lap.2023.0406,included,refined eligibility,
+RA01071,10.4103/jmas.jmas_115_22,included,refined eligibility,
+RA01081,10.1007/s00464-022-09594-z,included,refined eligibility,
+RA01103,10.2147/cmar.s435791,included,refined eligibility,
+RA01121,10.1007/s00464-022-09167-0,included,refined eligibility,
+RA01128,10.3389/fendo.2022.1073082,included,refined eligibility,
+RA01146,10.1002/jso.26918,included,refined eligibility,
+RA01163,10.1177/03915603221097166,included,refined eligibility,
+RA01170,10.1007/s00464-021-08827-x,included,refined eligibility,
+RA01202,10.1245/s10434-021-11051-5,included,refined eligibility,
+RA01223,10.4293/jsls.2021.00083,excluded,refined eligibility,No eligible complexity analysis
+RA01233,10.1245/s10434-021-10088-w,included,refined eligibility,
+RA01274,10.1002/rcs.2202,excluded,initial,Adult data not separable
+RA01276,10.1177/0003134820951498,included,refined eligibility,
+RA01325,10.1007/s11701-020-01056-9,excluded,initial,Adult data not separable
+RA01331,10.1186/s12893-020-00895-5,included,refined eligibility,
+RA01409,10.1177/1553350619858854,included,refined eligibility,
+RA01439,10.1002/jso.25364,included,refined eligibility,
+RA01455,10.1007/s00464-018-6346-2,excluded,initial,Adult data not separable
+RA01469,10.1016/j.urology.2018.08.037,included,refined eligibility,
+RA01474,10.1155/2019/9012910,included,refined eligibility,
+RA01476,10.1089/lap.2018.0286,included,refined eligibility,
+RA01485,10.1016/j.surg.2018.06.012,excluded,refined eligibility,Fluorescence assessment only
+RA01517,10.1007/s00464-017-5894-1,included,refined eligibility,
+RA01598,10.4174/astr.2025.108.6.367,excluded,refined eligibility,Robotic technique only
+RA01610,10.3760/cma.j.cn112137-20240621-01381,excluded,initial,Adrenal data not separable
+RA01611,10.29271/jcpsp.2024.10.1211,excluded,refined eligibility,Robotic technique only
+RA01618,10.7759/cureus.55276,excluded,initial,Adult data not separable
+RA01624,10.4174/astr.2023.105.2.69,included,refined eligibility,
+RA01633,10.3389/fsurg.2022.847472,included,refined eligibility,
+RA01634,10.3389/fsurg.2022.848565,included,refined eligibility,
+RA01642,10.7759/cureus.9887,included,refined eligibility,
+RA01651,10.21037/gs.2020.02.21,included,refined eligibility,
+RA01698,10.1007/s11701-011-0243-1,included,refined eligibility,
+RA02028,10.21037/ales-25-20,included,refined eligibility,

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152mm" height="131.86mm" viewBox="0 0 800 694" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>Selection of studies for the systematic review</title>
+<rect x="0" y="0" width="800" height="694" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<g id="title">
+<rect x="70" y="4" width="726" height="44" rx="6" fill="#FFC000" stroke="#C89D18" stroke-width="1.2"/>
+<text transform="translate(433.0 26) rotate(0)" y="6.6048" font-size="19.2" fill="#111111" font-weight="700" text-anchor="middle">Identification of studies via databases</text>
+</g>
+<g id="identification">
+<rect x="4" y="61" width="45" height="191" rx="6" fill="#9DC3E6" stroke="#111111" stroke-width="1.45"/>
+<text transform="translate(26.5 156.5) rotate(-90)" y="6.2608" font-size="18.2" fill="#111111" font-weight="700" text-anchor="middle">Identification</text>
+<rect x="70" y="61" width="332" height="191" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.45"/>
+<rect x="464" y="61" width="332" height="191" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.45"/>
+<text transform="translate(86 85) rotate(0)" y="5.848" font-size="17" fill="#111111" font-weight="700" text-anchor="start">Records identified (n = 4,256)</text>
+<text transform="translate(96 113.0) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="start">PubMed</text>
+<text transform="translate(384 113.0) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="end">709</text>
+<text transform="translate(96 136.4) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="start">Embase articles</text>
+<text transform="translate(384 136.4) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="end">1,545</text>
+<text transform="translate(96 159.8) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="start">Embase clinical trials</text>
+<text transform="translate(384 159.8) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="end">19</text>
+<text transform="translate(96 183.2) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="start">Web of Science</text>
+<text transform="translate(384 183.2) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="end">766</text>
+<text transform="translate(96 206.6) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="start">Scopus</text>
+<text transform="translate(384 206.6) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="end">1,183</text>
+<text transform="translate(96 230.0) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="start">CENTRAL</text>
+<text transform="translate(384 230.0) rotate(0)" y="5.6416" font-size="16.4" fill="#111111" font-weight="400" text-anchor="end">34</text>
+<text transform="translate(480 85) rotate(0)" y="5.8136" font-size="16.9" fill="#111111" font-weight="700" text-anchor="start">Records removed before screening</text>
+<text transform="translate(490 122) rotate(0)" y="5.848" font-size="17" fill="#111111" font-weight="400" text-anchor="start">Duplicates removed</text>
+<text transform="translate(490 145) rotate(0)" y="5.848" font-size="17" fill="#111111" font-weight="400" text-anchor="start">(n = 2,212)</text>
+<text transform="translate(490 190) rotate(0)" y="5.848" font-size="17" fill="#111111" font-weight="400" text-anchor="start">Ineligible publication types</text>
+<text transform="translate(490 213) rotate(0)" y="5.7792" font-size="16.8" fill="#111111" font-weight="400" text-anchor="start">(n = 1,495 of 2,044 unique records)</text>
+<line x1="402" y1="156.5" x2="455.29999999999995" y2="156.5" stroke="#111111" stroke-width="1.6"/>
+<polygon fill="#111111" points="454.29999999999995,151.75 463.4,156.5 454.29999999999995,161.25"/>
+</g>
+<g id="screening">
+<rect x="4" y="288" width="45" height="276" rx="6" fill="#9DC3E6" stroke="#111111" stroke-width="1.45"/>
+<text transform="translate(26.5 426.0) rotate(-90)" y="6.2608" font-size="18.2" fill="#111111" font-weight="700" text-anchor="middle">Screening</text>
+<rect x="70" y="288" width="332" height="72" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.45"/>
+<text transform="translate(86 312) rotate(0)" y="5.9856" font-size="17.4" fill="#111111" font-weight="400" text-anchor="start">Titles and abstracts screened</text>
+<text transform="translate(86 336) rotate(0)" y="5.9856" font-size="17.4" fill="#111111" font-weight="400" text-anchor="start">(n = 549)</text>
+<rect x="464" y="288" width="332" height="72" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.45"/>
+<text transform="translate(480 312) rotate(0)" y="5.9856" font-size="17.4" fill="#111111" font-weight="400" text-anchor="start">Records excluded</text>
+<text transform="translate(480 336) rotate(0)" y="5.9856" font-size="17.4" fill="#111111" font-weight="400" text-anchor="start">(n = 471)</text>
+<line x1="402" y1="324" x2="455.29999999999995" y2="324" stroke="#111111" stroke-width="1.6"/>
+<polygon fill="#111111" points="454.29999999999995,319.25 463.4,324 454.29999999999995,328.75"/>
+<rect x="70" y="396" width="332" height="72" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.45"/>
+<text transform="translate(86 420) rotate(0)" y="5.9856" font-size="17.4" fill="#111111" font-weight="400" text-anchor="start">Full texts assessed for eligibility</text>
+<text transform="translate(86 444) rotate(0)" y="5.9856" font-size="17.4" fill="#111111" font-weight="400" text-anchor="start">(n = 78)</text>
+<rect x="464" y="396" width="332" height="168" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.45"/>
+<text transform="translate(480 421) rotate(0)" y="5.7792" font-size="16.8" fill="#111111" font-weight="700" text-anchor="start">Full-text reports excluded (n = 21)</text>
+<text transform="translate(490 450.0) rotate(0)" y="5.5728" font-size="16.2" fill="#111111" font-weight="400" text-anchor="start">Adult data not separable</text>
+<text transform="translate(778 450.0) rotate(0)" y="5.5728" font-size="16.2" fill="#111111" font-weight="400" text-anchor="end">7</text>
+<text transform="translate(490 473.5) rotate(0)" y="5.5728" font-size="16.2" fill="#111111" font-weight="400" text-anchor="start">No eligible complexity analysis</text>
+<text transform="translate(778 473.5) rotate(0)" y="5.5728" font-size="16.2" fill="#111111" font-weight="400" text-anchor="end">6</text>
+<text transform="translate(490 497.0) rotate(0)" y="5.5728" font-size="16.2" fill="#111111" font-weight="400" text-anchor="start">Robotic technique only</text>
+<text transform="translate(778 497.0) rotate(0)" y="5.5728" font-size="16.2" fill="#111111" font-weight="400" text-anchor="end">4</text>
+<text transform="translate(490 520.5) rotate(0)" y="5.5728" font-size="16.2" fill="#111111" font-weight="400" text-anchor="start">Adrenal data not separable</text>
+<text transform="translate(778 520.5) rotate(0)" y="5.5728" font-size="16.2" fill="#111111" font-weight="400" text-anchor="end">2</text>
+<text transform="translate(490 544.0) rotate(0)" y="5.5728" font-size="16.2" fill="#111111" font-weight="400" text-anchor="start">Fluorescence assessment only</text>
+<text transform="translate(778 544.0) rotate(0)" y="5.5728" font-size="16.2" fill="#111111" font-weight="400" text-anchor="end">2</text>
+<line x1="402" y1="432" x2="455.29999999999995" y2="432" stroke="#111111" stroke-width="1.6"/>
+<polygon fill="#111111" points="454.29999999999995,427.25 463.4,432 454.29999999999995,436.75"/>
+</g>
+<g id="included">
+<rect x="4" y="600" width="45" height="90" rx="6" fill="#9DC3E6" stroke="#111111" stroke-width="1.45"/>
+<text transform="translate(26.5 645.0) rotate(-90)" y="6.2608" font-size="18.2" fill="#111111" font-weight="700" text-anchor="middle">Included</text>
+<rect x="70" y="600" width="332" height="90" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.45"/>
+<text transform="translate(86 629) rotate(0)" y="5.9512" font-size="17.3" fill="#111111" font-weight="400" text-anchor="start">Reports included (n = 57)</text>
+<text transform="translate(86 660) rotate(0)" y="5.7792" font-size="16.8" fill="#111111" font-weight="400" text-anchor="start">Estimated number of studies (n = 52)</text>
+</g>
+<g id="selection-path">
+<line x1="236.0" y1="252" x2="236.0" y2="279.29999999999995" stroke="#111111" stroke-width="1.6"/>
+<polygon fill="#111111" points="231.25,278.29999999999995 236.0,287.4 240.75,278.29999999999995"/>
+<line x1="236.0" y1="360" x2="236.0" y2="387.29999999999995" stroke="#111111" stroke-width="1.6"/>
+<polygon fill="#111111" points="231.25,386.29999999999995 236.0,395.4 240.75,386.29999999999995"/>
+<line x1="236.0" y1="468" x2="236.0" y2="591.3" stroke="#111111" stroke-width="1.6"/>
+<polygon fill="#111111" points="231.25,590.3 236.0,599.4 240.75,590.3"/>
+</g>
+</svg>

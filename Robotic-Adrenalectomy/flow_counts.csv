@@ -1,0 +1,16 @@
+workflow_label,selection_step,count
+n1,Records imported,4256
+n2,Duplicate records removed,2212
+,Records after deduplication,2044
+n3,Ineligible publication types removed,1495
+n4,Records screened by title and abstract,549
+n5,Records excluded by title and abstract,471
+n6,Reports sought for retrieval,78
+,Reports not retrieved,0
+,Full texts assessed,78
+n7,Initially excluded full texts,9
+n8,Reports retained for reassessment,69
+,Additional exclusions after eligibility criteria were refined,12
+,Full texts excluded in total,21
+n9,Reports included,57
+,Estimated studies represented,52
